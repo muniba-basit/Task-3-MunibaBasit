@@ -1,17 +1,18 @@
-# 🚀 Smart Planner API
+# 🚀 Smart Planner API (MySQL Version)
 
-A lightweight RESTful API built with Node.js and Express to power the Smart Daily Planner application. This backend manages task persistence and provides standard CRUD operations.
+A robust RESTful API built with Node.js and Express, utilizing a MySQL database for persistent storage to power the Smart Daily Planner application.
 
 ## 🛠️ Tech Stack
 
 - **Node.js**: JavaScript runtime environment.
 - **Express.js**: Web framework for building the API.
-- **In-Memory Storage**: Current implementation uses a local array for rapid development (resets on server restart).
+- **MySQL**: Relational database for persistent task and user data.
 
 ## 🚦 Getting Started
 
 ### Prerequisites
 - [Node.js](https://nodejs.org/) installed on your machine.
+- **MySQL Server**: Installed and running locally or on a remote host.
 
 ### Installation
 1. Navigate to the backend directory:
@@ -21,6 +22,17 @@ A lightweight RESTful API built with Node.js and Express to power the Smart Dail
 2. Install dependencies:
    ```bash
    npm install
+   ```
+
+### Database Setup
+1. Create a MySQL database named `smart_planner`.
+2. Configure your connection details in a `.env` file:
+   ```env
+   DB_HOST=localhost
+   DB_USER=your_username
+   DB_PASSWORD=your_password
+   DB_NAME=smart_planner
+   PORT=5000
    ```
 
 ### Running the Server
